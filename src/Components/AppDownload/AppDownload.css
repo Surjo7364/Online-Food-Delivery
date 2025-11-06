@@ -1,0 +1,73 @@
+.appdownload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* background: linear-gradient(135deg, #fff7e6, #ffe0b2); */
+  padding: 60px 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  margin: 60px auto;
+  /* width: px; */
+  transition: all 0.3s ease;
+}
+
+.appdownload-text {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ff8800;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* ====== Images ====== */
+.appdownload-images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.appdownload-images img {
+  width: 170px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.appdownload-images img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.5);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .appdownload {
+    padding: 40px 15px;
+  }
+
+  .appdownload-text {
+    font-size: 26px;
+  }
+
+  .appdownload-images img {
+    width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .appdownload-text {
+    font-size: 22px;
+  }
+
+  .appdownload-images {
+    gap: 15px;
+  }
+
+  .appdownload-images img {
+    width: 130px;
+  }
+}

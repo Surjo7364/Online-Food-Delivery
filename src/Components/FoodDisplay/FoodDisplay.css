@@ -1,0 +1,115 @@
+.food-display {
+  width: 100%;
+  padding: 30px 50px;
+  background-color: #f8f9fa;
+}
+
+.food-display h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.food-display-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.food-item {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.2s ease;
+}
+
+.food-item:hover {
+  transform: scale(1.05);
+}
+
+.food-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.food-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #222;
+}
+
+.food-price {
+  font-size: 18px;
+  color: #007bff;
+  margin: 6px 0;
+}
+
+.food-desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.food-cat {
+  font-size: 13px;
+  color: #999;
+}
+
+/* ⭐ Rating Section */
+.rating {
+  margin-top: 10px;
+  font-size: 22px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.star {
+  margin: 0 2px;
+  transition: color 0.2s ease;
+}
+
+.star.filled {
+  color: gold;
+}
+
+.star:hover {
+  color: orange;
+}
+
+/* ➕ Item Counter */
+.item-counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.item-counter button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.item-counter button:hover {
+  background-color: #0056b3;
+}
+
+.item-counter span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}

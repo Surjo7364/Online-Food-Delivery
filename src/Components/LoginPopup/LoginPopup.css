@@ -1,0 +1,105 @@
+.login-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.login-popup-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-popup-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-popup-title h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.login-popup-title img {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.login-popup-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-popup-inputs input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.login-popup-inputs input:focus {
+  border-color: #ff6347;
+  box-shadow: 0 0 4px rgba(255, 99, 71, 0.3);
+}
+
+button {
+  background-color: #ff6347;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e5533f;
+}
+
+.login-popup-condition {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.login-popup-condition input {
+  margin-top: 4px;
+}
+
+p {
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+p span {
+  color: #ff6347;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+p span:hover {
+  text-decoration: underline;
+}

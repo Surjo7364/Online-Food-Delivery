@@ -1,0 +1,122 @@
+.explore-menu {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.explore-menu h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.explore-menu p {
+  font-size: 1rem;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+
+.explore-menu-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+
+.explore-menu-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 25px;
+  scroll-behavior: smooth;
+  /* scrollbar-width: none; */
+  padding: 10px 40px; 
+  scroll-snap-type: x mandatory;
+}
+
+.explore-menu-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===== Menu Item ===== */
+.explore-menu-item {
+  flex: 0 0 auto;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  padding: 10px;
+  min-width: 140px;
+  scroll-snap-align: center; 
+}
+
+.explore-menu-item:hover {
+  transform: scale(1.05);
+}
+
+.explore-menu-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.explore-menu-item p {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Active (Selected) */
+.active-border {
+  border: 2px solid orange;
+  background-color: rgba(255, 165, 0, 0.1);
+  transform: scale(1.07);
+}
+
+/* ===== Scroll Buttons ===== */
+.scroll-btn {
+  background-color: rgba(255, 165, 0, 0.8);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  padding: 10px 14px;
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background-color: orange;
+}
+
+.scroll-btn.left {
+  left: 10px;
+}
+
+.scroll-btn.right {
+  right: 10px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .scroll-btn {
+    display: none;
+  }
+
+  .explore-menu-scroll {
+    padding: 10px 20px; /* smaller side padding on mobile */
+    gap: 15px;
+  }
+}
+
+@media (min-width: 992px) {
+  .explore-menu-scroll {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}
